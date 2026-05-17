@@ -335,7 +335,7 @@ Project Library — це онлайн-платформа для оренди к�
 </table>
 <h2>5. Database Design</h2>
 
-<h3>5.1 ER Diagram</h3>
+<h3>ER Diagram</h3>
 <img width="1740" height="1419" alt="ProjectLibrary" src="https://github.com/user-attachments/assets/95354ce4-1102-46f0-9994-e395642baed6" />
 
 </body>
